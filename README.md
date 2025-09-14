@@ -11,4 +11,7 @@ Note: this script directly operates on databases instead of via rest-api. Do bac
 |----------------|-------------------|-------------------|
 | v1.0.0         | 4.8.0             | 27                |
 
+## Limitations
+- Cloudreve does not support one user in multiple groups yet. So it's required to specify new group for user when migrating users.
+
 ## Usage
